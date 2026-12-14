@@ -54,4 +54,30 @@ Report:
 
 Passing tests, documentation and evidence are supporting measures, not substitutes for working software.
 
+## 9. Bias towards subtraction over addition
+
+The best implementation is the simplest one that fully satisfies the functional requirements.
+
+Before adding code, consider whether the objective can be achieved by removing, simplifying, replacing or reusing existing code.
+
+- Minimize the amount of code required to deliver each feature.
+- Prefer subtraction over addition wherever practical.
+- Reuse existing functionality before introducing new implementations.
+- Remove redundant code, obsolete logic and unnecessary dependencies when safely replacing them.
+- Avoid unnecessary abstractions, wrappers, configuration, indirection and architectural layers.
+- Prefer native language and framework capabilities over custom implementations.
+- Do not implement speculative functionality for hypothetical future requirements.
+- Minimize the scope of changes and avoid unrelated refactoring.
+- Preserve readability, correctness, security, performance and maintainability.
+
+Treat every additional line of code as a potential long-term maintenance liability.
+
+Do not artificially reduce line counts through obscure syntax, excessive compression or removal of necessary safeguards.
+
+Evaluate implementations by the functionality delivered relative to their total complexity, maintenance burden and resource consumption.
+
+Where two implementations deliver equivalent functionality and quality, prefer the simpler and smaller implementation.
+
+The objective is maximum functionality with minimum necessary code and complexity.
+
 The overarching objective is to maximize usable functionality and business value per unit of time, cost and effort.
