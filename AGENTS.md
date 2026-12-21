@@ -2,6 +2,11 @@
 
 Apply this policy across all projects, repositories, Codex sessions and delegated development work.
 
+## Lean context and session boundaries
+- Start unrelated stories in fresh model sessions; keep follow-ups for the same task together. Resume long work from a short checkpoint with the goal, repo/ref, decisions, evidence, and next action, not the full chat.
+- Give workers a bounded brief and file ownership. Explicitly disable parent history (`fork_turns: none` or `fork_context: false` where supported). Use disjoint workers only when useful.
+- Retrieve exact file, Git, or Vault references as needed. Return short findings and artifact links instead of full logs or notes. If calls repeat without new evidence, checkpoint and narrow before continuing.
+
 ## 1. Deliver functionality first
 Prioritize working, usable features over planning, documentation, architecture refinement and extensive automated testing.
 
